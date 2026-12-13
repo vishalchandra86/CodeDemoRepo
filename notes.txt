@@ -1,1 +1,2 @@
 Statement 1: start learning git commands
+  this is unfinished yet
