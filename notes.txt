@@ -3,3 +3,5 @@ Statement 1: start learning git commands
 Statement 2: done cloning git repository
 
 Add Formula:(a+b)(a+b)=a*a + 2*a*b + b*b
+
+add Formula:(a+b)(a+b)(a+b)=a*a*a +3*a*a*b +3*a*b*b +b*b*b
